@@ -2,10 +2,20 @@
 using PersonalLibraryManagementSystem.Managers;
 using PersonalLibraryManagementSystem.Models;
 LibraryManager libraryManager = new LibraryManager();
-//libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "Clean Code", "Robert C. Martin", 464));
-//libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "Clean Code", "Robert C. Martin", 999));
-//libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "National Geographic", "National Geographic Partners", 150));
-//libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "National Geographic", "National Geographic Partners", 999));
+// Books
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "Clean Code", "Robert C. Martin", 464));
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "The Pragmatic Programmer", "David Thomas and Andrew Hunt", 320));
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "Code Complete", "Steve McConnell", 960));
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "Head First C#", "Andrew Stellman and Jennifer Greene", 785));
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "C# 12 in a Nutshell", "Joseph Albahari", 1086));
+// libraryManager.AddItem(new Book(libraryManager.FindEmptyIndex(), "The C# Player's Guide", "R. B. Whitaker", 489));
+// Magazines
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "National Geographic", "National Geographic Partners", 1));
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "Scientific American", "Springer Nature", 1));
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "Harvard Business Review", "Harvard Business Publishing", 1));
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "Foreign Affairs", "Council on Foreign Relations", 1));
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "IEEE Spectrum", "IEEE", 1));
+// libraryManager.AddItem(new Magazine(libraryManager.FindEmptyIndex(), "ACM Queue", "Association for Computing Machinery", 1));
 
 
 while (true)
