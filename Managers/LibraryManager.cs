@@ -288,12 +288,5 @@ namespace PersonalLibraryManagementSystem.Managers
             }
             return total;
         }
-
-        //public void ConsoleColors.WriteColoredLine(string text, ConsoleColor color)
-        //{
-        //    Console.ForegroundColor = color;
-        //    Console.WriteLine(text);
-        //    Console.ResetColor();
-        //}
     }
 }
